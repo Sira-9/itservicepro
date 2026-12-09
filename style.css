@@ -1,0 +1,48 @@
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--pri:#2563EB;--lt:#DBEAFE;--bg:#F3F7FE;--card:#FFFFFF;--tx:#0F172A;--mut:#64748B;--bd:#D5E1F5;--ok:#16a34a;--bad:#dc2626;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0B1220;--card:#131C2E;--tx:#E5EDFB;--mut:#8EA0BF;--bd:#25324D;--lt:#1B2B4D;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0B1220;--card:#131C2E;--tx:#E5EDFB;--mut:#8EA0BF;--bd:#25324D;--lt:#1B2B4D;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:14px/1.5 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.sidebar{position:fixed;top:env(safe-area-inset-top,0px);bottom:0;left:0;width:230px;background:var(--pri);color:#fff;padding:18px 12px;overflow-y:auto;z-index:20;transition:transform .2s}
+.brand{font-weight:700;font-size:18px;padding:4px 10px 16px}
+.nav-links{list-style:none;margin:0;padding:0}
+.nav-links a{display:flex;gap:10px;align-items:center;color:#DBEAFE;text-decoration:none;padding:9px 12px;border-radius:8px;margin-bottom:2px;font-weight:500}
+.nav-links a:hover{background:rgba(255,255,255,.14)}
+.nav-links a.on{background:#fff;color:var(--pri)}
+.main{margin-left:230px}
+.top-bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;display:flex;align-items:center;gap:10px;padding:10px 22px;background:var(--card);border-bottom:1px solid var(--bd)}
+.top-bar h1{font-size:18px;margin:0;flex:1}
+.who{color:var(--mut);font-size:13px}
+.menu{display:none}
+.wrap{padding:22px;max-width:1200px}
+.btn{background:var(--pri);color:#fff;border:0;border-radius:8px;padding:8px 14px;font:inherit;font-weight:600;cursor:pointer}
+.btn.ghost{background:var(--lt);color:var(--pri)}
+.btn.sm{padding:4px 9px;font-size:12px}
+.btn.danger{background:var(--bad)}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-bottom:16px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:16px}
+.card h3{margin:0 0 10px;font-size:15px}
+.stat b{display:block;font-size:26px;color:var(--pri)}
+.stat span{color:var(--mut);font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+.tw{overflow-x:auto;border:1px solid var(--bd);border-radius:12px;background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:640px}
+th{background:var(--pri);color:#fff;text-align:left;padding:10px 12px;font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+td{padding:10px 12px;border-top:1px solid var(--bd)}
+tr:nth-child(even) td{background:color-mix(in srgb,var(--lt) 45%,transparent)}
+.bar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px;align-items:center}
+input,select,textarea{font:inherit;color:var(--tx);background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:8px 10px;width:100%}
+.bar input,.bar select{width:auto;min-width:160px}
+label{display:block;font-weight:600;font-size:12px;margin:10px 0 4px;color:var(--mut)}
+.pill{display:inline-block;padding:2px 9px;border-radius:99px;font-size:12px;font-weight:600;background:var(--lt);color:var(--pri)}
+.cards{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.cards .card p{color:var(--mut);margin:6px 0}
+.modal{position:fixed;inset:0;background:rgba(2,8,23,.55);display:flex;align-items:center;justify-content:center;z-index:50;padding:16px}
+.modal .card{width:100%;max-width:480px;max-height:90vh;overflow:auto}
+.login{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px}
+.login .card{width:100%;max-width:380px}
+.toast{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));background:var(--pri);color:#fff;padding:10px 14px;border-radius:10px;z-index:60;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.cv{position:relative;height:240px}
+.hide{display:none!important}
+@media(max-width:800px){.sidebar{transform:translateX(-100%)}.sidebar.open{transform:none}.main{margin-left:0}.menu{display:inline-block}.wrap{padding:14px}}
