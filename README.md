@@ -80,4 +80,4 @@ Services, tickets, requests, assets, clients and articles are stored in JavaScri
 
 ## Author
 
-Your Name – Web Development Internship Project
+Sindu(Sira-9)
