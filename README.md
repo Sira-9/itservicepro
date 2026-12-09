@@ -5,7 +5,7 @@ A frontend-only IT services portal for managing services, support tickets, servi
 ## 🔗 Live Demo & Video
 
 - **Live Demo:** (https://sira-9.github.io/itservicepro/)
-- **YouTube Demo:** https://youtu.be/YOUR-VIDEO-ID
+- **YouTube Demo:** https://youtu.be/sqckSqxBPb8?si=DAWPrQF8pTPebxiG
 
 **Demo login:** enter any email and password, then pick a role (Admin, Technician or Client).
 
